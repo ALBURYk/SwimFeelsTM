@@ -6,12 +6,12 @@
   <title>Swim Feels</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <!--
-    🔤 ШРИФТ: Manrope — официальный шрифт Swim Feels по брендбуку
+    ШРИФТ: Manrope — официальный шрифт Swim Feels по брендбуку
   -->
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet" />
   <style>
     /* ══════════════════════════════════════════════════════
-       🎨 ЦВЕТА — фирменная палитра по брендбуку Swim Feels
+       ЦВЕТА — фирменная палитра по брендбуку Swim Feels
     ══════════════════════════════════════════════════════ */
     :root {
       /* Основные цвета */
@@ -53,9 +53,9 @@
       font-weight: 600;
       border-radius: 100px;
       cursor: pointer;
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
     }
-    .btn-primary:hover { background: var(--pink); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(255,65,145,0.3); }
+    .btn-primary:hover { background: var(--pink); transform: translateY(-2px); }
     .btn-primary:active { transform: translateY(-1px); }
 
     .btn-outline {
@@ -68,9 +68,9 @@
       font-weight: 600;
       border-radius: 100px;
       cursor: pointer;
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
     }
-    .btn-outline:hover { background: var(--navy); color: var(--white); transform: translateY(-3px); }
+    .btn-outline:hover { background: var(--navy); color: var(--white); transform: translateY(-2px); }
 
     .btn-pink {
       padding: 14px 36px;
@@ -82,9 +82,9 @@
       font-weight: 600;
       border-radius: 100px;
       cursor: pointer;
-      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background 0.25s ease, transform 0.25s ease;
     }
-    .btn-pink:hover { opacity: 0.85; transform: translateY(-3px); box-shadow: 0 8px 24px rgba(255,65,145,0.3); }
+    .btn-pink:hover { background: var(--pink); transform: translateY(-2px); }
 
     /* ══ НАВИГАЦИЯ ════════════════════════════════════════ */
     nav {
@@ -131,9 +131,9 @@
       font-weight: 600;
       border-radius: 100px;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: background 0.25s ease, transform 0.25s ease;
     }
-    .nav-cta:hover { background: var(--pink); }
+    .nav-cta:hover { background: var(--pink); transform: translateY(-2px); }
 
     /* ══ ЯЗЫКИ ═══════════════════════════════════════════ */
     .nav-languages {
@@ -240,7 +240,7 @@
     }
     .hero-actions { margin-top: 44px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
     .hero-actions .btn-primary { background: var(--yellow); color: var(--navy); }
-    .hero-actions .btn-primary:hover { background: var(--teal); }
+    .hero-actions .btn-primary:hover { background: var(--blue); color: var(--navy); }
     .hero-actions .btn-outline { color: var(--white); border-color: rgba(255,255,255,0.4); }
     .hero-actions .btn-outline:hover { background: rgba(255,255,255,0.1); color: var(--white); }
     
@@ -296,9 +296,9 @@
       font-family: var(--font);
       font-size: 12px; font-weight: 700;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: background 0.25s ease, transform 0.25s ease;
     }
-    .pool-btn:hover { background: var(--pink); }
+    .pool-btn:hover { background: var(--pink); transform: translateY(-2px); }
 
     /* ══ ABOUT ════════════════════════════════════════════ */
     #about { background: var(--white); }
@@ -370,8 +370,16 @@
     .work-item:hover .work-name { color: var(--yellow); }
     .work-tags { display: flex; gap: 8px; }
     .work-tag { padding: 4px 14px; border: 1px solid rgba(255,255,255,0.2); border-radius: 100px; font-size: 11px; color: rgba(255,255,255,0.6); font-weight: 600; }
-    .work-arrow { color: rgba(255,255,255,0.3); font-size: 20px; transition: color 0.2s; }
-    .work-item:hover .work-arrow { color: var(--yellow); }
+    .work-arrow {
+      width: 12px;
+      height: 12px;
+      border-top: 2px solid rgba(255,255,255,0.3);
+      border-right: 2px solid rgba(255,255,255,0.3);
+      transform: rotate(45deg);
+      transition: border-color 0.2s, transform 0.2s;
+      flex-shrink: 0;
+    }
+    .work-item:hover .work-arrow { border-color: var(--yellow); transform: translateX(4px) rotate(45deg); }
 
     /* ══ SHOP / COACHES ══════════════════════════════════ */
     #shop { background: var(--light-blue); }
@@ -431,10 +439,10 @@
       font-family: var(--font);
       font-size: 13px; font-weight: 700;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: background 0.25s ease, transform 0.25s ease;
       text-align: center;
     }
-    .coach-btn:hover { background: var(--pink); }
+    .coach-btn:hover { background: var(--pink); transform: translateY(-2px); }
 
     /* ══ CONTACT ═════════════════════════════════════════ */
     #contact { background: var(--white); }
@@ -462,7 +470,7 @@
       cursor: pointer;
       padding: 2px 0;
       border-bottom: 2px solid transparent;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
       display: inline-block;
     }
     .contact-link:hover {
@@ -477,19 +485,17 @@
       align-items: center;
       gap: 10px;
       padding: 12px 18px;
-      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+      background: var(--navy);
       color: var(--white);
       border-radius: 999px;
       font-weight: 700;
-      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.24);
       border-bottom: none;
     }
     .contact-phone-link:hover {
       color: var(--white);
-      background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+      background: var(--pink);
       border-bottom-color: transparent;
       transform: translateY(-2px);
-      box-shadow: 0 16px 30px rgba(37, 99, 235, 0.32);
     }
     .contact-phone-link svg {
       width: 20px;
@@ -853,7 +859,7 @@
 <div id="app"></div>
 <script>
   /* ══════════════════════════════════════════════════════
-     📝 ДАННЫЕ САЙТА — ВСЁ МЕНЯЙ ЗДЕСЬ
+     ДАННЫЕ САЙТА — ВСЁ МЕНЯЙ ЗДЕСЬ
   ══════════════════════════════════════════════════════ */
 
   const NAV_LINKS = [
@@ -883,8 +889,8 @@
     title: 'Кто\nмы такие',
     text1: 'Swim Feels — школа плавания, где учат не просто держаться на воде, а плавать уверенно и с удовольствием.',
     text2: 'Работаем с детьми и взрослыми с нуля и доводим до результата, благодаря понятной системе тренировок и вниманию к каждому ученику.',
-    btn:   'Наши достижения →',
-    // 📸 ФОТО: замени null на 'photo.jpg' — положи файл рядом с index.html
+    btn:   'Наши достижения',
+    // ФОТО: замени null на 'photo.jpg' — положи файл рядом с index.html
     photo: "/coaches/SWIMFEELS.png",
   };
 
@@ -998,7 +1004,7 @@
       id: 1,
       name: 'Бассейн "NeoTech"',
       address: 'Улица Ильяса Омарова, 12, Астана',
-      description: '✔ Тёплая вода ✔ Чистые раздевалки ✔ Удобное расположение',
+      description: 'Тёплая вода, чистые раздевалки, удобное расположение',
       image: '/coaches/NeoTECH.PNG',
       link: 'https://2gis.kz/astana/geo/70000001081223465',
     },
@@ -1006,7 +1012,7 @@
       id: 2,
       name: 'Бассейн "New Generation School"',
       address: 'Улица Култегин, 12, Астана',
-      description: '✔ Тёплая вода ✔ Чистые раздевалки ✔ Удобное расположение',
+      description: 'Тёплая вода, чистые раздевалки, удобное расположение',
       image: '/coaches/NGS.PNG',
       link: 'https://2gis.kz/astana/geo/70000001104784840',
     },
@@ -1014,7 +1020,7 @@
       id: 3,
       name: 'Бассейн "Fit Nation"',
       address: 'Проспект Туран, 4/1, Астана',
-      description: '✔ Тёплая вода ✔ Чистые раздевалки ✔ Удобное расположение',
+      description: 'Тёплая вода, чистые раздевалки, удобное расположение',
       image: '/coaches/FitNation.PNG',
       link: 'https://2gis.kz/astana/geo/70000001097382366',
     },
@@ -1113,9 +1119,9 @@
     title: 'Начните плавать\n уже сейчас',
     subtitle: 'Напишите нам — подберём удобный бассейн, время и формат занятий для вас или вашего ребёнка. Ответим в течение 10–15 минут.',
     benefits: [
-      '✔ Подходит для новичков',
-      '✔ Работаем с детьми и взрослыми',
-      '✔ Помогаем преодолеть страх воды',
+      'Подходит для новичков',
+      'Работаем с детьми и взрослыми',
+      'Помогаем преодолеть страх воды',
     ],
     qrTitle: 'Напишите нам удобным способом:',
     instagramLabel: 'Наш Instagram',
@@ -1129,7 +1135,7 @@
 
   const FOOTER = {
     logo: 'Swim Feels',
-    copy: '© 2026 Swim Feels. Все права защищены. made by Albury',
+    copy: '© 2026 Swim Feels. Все права защищены. made by Albury(+7 775 907 0320)',
   };
 
   /* ══════════════════════════════════════════════════════
@@ -1234,7 +1240,7 @@
           <img src="" alt="">
         </div>
         
-        <button class="btn-primary modal-cta" style="margin-top:28px">Связаться с нами →</button>
+        <button class="btn-primary modal-cta" style="margin-top:28px">Связаться с нами</button>
       </div>
     `);
     
@@ -1353,7 +1359,7 @@
   }
 
   function showToast(msg) {
-    const t = el('div', 'toast', `<span class="toast-icon">✓</span><span class="toast-text">${msg}</span>`);
+    const t = el('div', 'toast', `<span class="toast-icon">OK</span><span class="toast-text">${msg}</span>`);
     document.body.appendChild(t);
     setTimeout(() => t.remove(), 3500);
   }
@@ -1438,7 +1444,7 @@
             <div class="work-name">${item.name}</div>
             <div class="work-tags">${item.tags.map(t=>`<span class="work-tag">${t}</span>`).join('')}</div>
           </div>
-          <div class="work-arrow">↗</div>
+          <div class="work-arrow" aria-hidden="true"></div>
         </div>`).join('')}
         
     </div>
@@ -1466,11 +1472,11 @@ const shop = el('section','',`
             <div class="coach-bio">${c.bio}</div>
             <div class="coach-price">${c.price}</div>
           </div>
-          <button class="coach-btn" data-i="${i}">Записаться →</button>
+          <button class="coach-btn" data-i="${i}">Записаться</button>
         </div>`).join('')}
     </div>
     <div style="text-align:center;margin-top:40px;">
-      <button id="coaches-toggle-btn" class="btn-primary">Показать всех тренеров ↓</button>
+      <button id="coaches-toggle-btn" class="btn-primary">Показать всех тренеров</button>
     </div>
   `);
   shop.id='shop';
@@ -1527,7 +1533,7 @@ const shop = el('section','',`
       }
     });
 
-    toggleBtn.textContent = coachesExpanded ? '↑ Скрыть тренеров' : 'Показать всех тренеров ↓';
+    toggleBtn.textContent = coachesExpanded ? 'Скрыть тренеров' : 'Показать всех тренеров';
 
     if (!coachesExpanded) {
       setTimeout(() => scrollTo('shop'), 350);
@@ -1585,12 +1591,12 @@ const shop = el('section','',`
       ${MERCH.map((m,i)=>`
         <div class="coach-card" data-merch-index="${i}">
           <div class="coach-avatar">
-            ${m.image ? `<img src="${m.image}" alt="${m.description}">` : `<div class="coach-avatar-placeholder">📦</div>`}
+            ${m.image ? `<img src="${m.image}" alt="${m.description}">` : `<div class="coach-avatar-placeholder">SF</div>`}
           </div>
           <div class="coach-body">
             <div class="merch-price-list">${m.prices.map(p=>`<div>${p.item} - ${p.price}</div>`).join('')}</div>
           </div>
-          <button class="coach-btn" data-i="${i}">Купить →</button>
+          <button class="coach-btn" data-i="${i}">Купить</button>
         </div>`).join('')}
     </div>
   `);
@@ -1611,7 +1617,7 @@ const shop = el('section','',`
             <div class="pool-name">${p.name}</div>
             <div class="pool-address">${p.address}</div>
             <div class="pool-desc">${p.description}</div>
-            <button class="pool-btn" data-link="${p.link}">📍 2GIS →</button>
+            <button class="pool-btn" data-link="${p.link}">Открыть в 2GIS</button>
           </div>
         </div>`).join('')}
     </div>
